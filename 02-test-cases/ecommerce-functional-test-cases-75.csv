@@ -1,0 +1,46 @@
+﻿Test Case ID;Module;Test Scenario;Preconditions;Test Steps;Test Data;Expected Result;Actual Result;Status;Priority
+TC_REGI_001;Registration;Register with valid user details;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;High
+TC_REGI_002;Registration;Register with existing email address;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;High
+TC_REGI_003;Registration;Register with existing username;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;High
+TC_REGI_004;Registration;Register with empty username;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;High
+TC_REGI_005;Registration;Register with empty email;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;High
+TC_REGI_006;Registration;Register with empty password;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_007;Registration;Register with invalid email format;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_008;Registration;Register with short password;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_009;Registration;Register with password mismatch;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_010;Registration;Register with special characters in username;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_011;Registration;Register with maximum allowed field length;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_012;Registration;Register with spaces in fields;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_013;Registration;Verify validation messages;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_014;Registration;Verify successful registration redirect;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
+TC_REGI_015;Registration;Verify duplicate account prevention;Application is available and user can access the module;"1. Navigate to module
+2. Perform required action
+3. Verify result";Valid and invalid test data based on scenario;Application should behave according to expected requirement;-;Not Tested;Medium
